@@ -1,0 +1,37 @@
+.Image-block-glitch {
+  position: relative;
+  isolation: isolate;
+  transform: translateZ(0);
+  will-change: filter;
+}
+
+.Image-block-glitch[data-image-block-glitch-ready="true"] {
+  filter: var(--image-block-filter);
+}
+.Image-block-glitch {
+  position: relative;
+}
+
+.Image-block-glitch__stage {
+  position: relative;
+  width: 100%;
+  line-height: 0;
+  overflow: hidden;
+  border-radius: inherit;
+}
+
+.Image-block-glitch__source {
+  width: 100%;
+  height: auto;
+  display: block;
+  visibility: hidden;
+}
+
+.Image-block-glitch__canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  pointer-events: none;
+}

@@ -1,0 +1,10 @@
+.Line-block-glitch {
+  position: relative;
+  isolation: isolate;
+  transform: translateZ(0);
+  will-change: filter;
+}
+
+.Line-block-glitch[data-line-block-glitch-ready="true"] {
+  filter: var(--line-block-filter);
+}

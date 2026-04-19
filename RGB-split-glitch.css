@@ -1,0 +1,11 @@
+.RGB-split-glitch {
+  --split-dim: 1;
+  position: relative;
+  isolation: isolate;
+  transform: translateZ(0);
+  will-change: filter;
+}
+
+.RGB-split-glitch[data-glitch-ready="true"] {
+  filter: var(--glitch-filter) brightness(var(--split-dim));
+}

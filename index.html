@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Glitch-Art front-end basic demo" />
+    <meta name="theme-color" content="#1C1C1C" />
+    <meta name="color-scheme" content="dark" />
+    <title>Glitch-Art Demo</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="RGB-split-glitch.css" />
+    <link rel="stylesheet" href="Image-block-glitch.css" />
+    <link rel="stylesheet" href="Line-block-glitch.css" />
+  </head>
+  <body>
+    <div id="demo-container" class="demo-container" aria-label="glitch demo container">
+      <h1>Glitch-Art Demo</h1>
+      <div
+        class="RGB-split-glitch"
+        data-glitch-intensity="0.01"
+        data-glitch-amplitude="5"
+        data-glitch-amount="1"
+      >
+        <h2>RGB颜色分离故障（RGB Split Glitch）</h2>
+        <img src="./earth.png" alt="image" />
+      </div>
+      <div
+        class="Image-block-glitch"
+        data-block-cols="10"
+        data-block-rows="10"
+        data-block-intensity="1"
+        data-block-shift="10"
+        data-block-frequency="0.2"
+      >
+        <h2>错位图块故障（Image Block Glitch）</h2>
+        <img src="./earth.png" alt="image block glitch" />
+      </div>
+      <div
+        class="Line-block-glitch"
+        data-line-intensity="1"
+        data-line-shift="10"
+        data-line-frequency="0.6"
+        data-line-angle="horizontal"
+        data-line-width="1"
+        data-line-amount="0.35"
+        data-line-offset="1"
+      >
+        <h2>错位线条故障（Line Block Glitch）</h2>
+        <img src="./earth.png" alt="line block glitch" />
+      </div>
+    </div>
+    <script src="RGB-split-glitch.js" defer></script>
+    <script src="Image-block-glitch.js" defer></script>
+    <script src="Line-block-glitch.js" defer></script>
+    <script src="main.js" defer></script>
+  </body>
+</html>
